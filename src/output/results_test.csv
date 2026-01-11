@@ -1,0 +1,486 @@
+hypothesis_id,book,character,caption,claim,final_label,confidence,evidence_used,evidence_decisions
+95,The Count of Monte Cristo,Noirtier,The Fatal Decision of the Hundred Days,"Learning that Villefort meant to denounce him to Louis XVIII, Noirtier pre-emptively handed the conspiracy dossier to a British spy—the very file the Count of Monte Cristo later acquired—thereby engineering his son’s “lawful” murder.",NEUTRAL,0.5309056639671326,"“Faults or crimes,” responded Monte Cristo with a negligent air.
+
+“And that you alone, amongst the men whom you do not recognize as your
+brothers—for you have said so,” observed Villefort in a tone that ||| “And this king’s attorney was named Villefort?” asked Monte Cristo
+carelessly.
+
+“Yes, your excellency; he came from Marseilles, where he had been","NEUTRAL:0.5309056639671326, NEUTRAL:0.46967095136642456"
+136,The Count of Monte Cristo,Faria,Escape and Secret Life,"From 1800 onward he lived quietly on a small island, drafting a vast work on human intelligence while sending chapters out by secret courier.",NEUTRAL,0.44397303462028503,"had previously sent to the island several cases of preserved food, some
+clothes, tools, weapons, and a supply of powder and shot. The abandoned
+man could therefore employ his time to advantage. Nothing was wanting,
+not even books, foremost among which was a Bible. ||| preserved his map of New Zealand, and could therefore search out the
+safest routes.
+
+After some discussion, the fugitives resolved to proceed eastward
+towards the Bay of Plenty. This course would lead them through","NEUTRAL:0.3882220983505249, CONTRADICTION:0.44397303462028503"
+59,In Search of the Castaways,Thalcave,nan,"Posing as a relay-station hand, he slipped captivity, returned to the mountains and stayed alive with rope-climbing and avalanche-reading skills.",NEUTRAL,0.41874656081199646,"with the rest of their tribe in Lachlan. He had been in the train to
+which the accident had happened, and had, with childlike confidence,
+troubled less about his fate than did those of older years. Going to a
+little distance, and laying himself on the grass, he had soon fallen
+into the slumber from which our travelers had aroused him. ||| Glenarvan and his companions, revived by the aid of the major,
+gradually recovered consciousness. Indeed, they had only undergone
+a severe giddiness. The mountain was descended, and they would have
+applauded a means of locomotion which had been entirely at nature's","CONTRADICTION:0.3735475540161133, NEUTRAL:0.41874656081199646"
+60,In Search of the Castaways,Thalcave,nan,"First rescue: in 1852 an avalanche buried a silver-prospecting caravan; Thalcave led a night dig that saved eight survivors, among them French geographer Roux.",NEUTRAL,0.5724793076515198,"first of the chain of forts built on the southern frontier against the
+plundering natives. But not a shadow of an Indian did they encounter,
+to the increasing surprise of Thalcave; although, towards the middle of
+the day, three rovers of the plain, well armed and mounted, gazed for
+a moment at the little party, but prevented their approach, galloping ||| NEWS OF THE LOST CAPTAIN.
+
+
+At eight o'clock the next morning Thalcave gave the signal for
+departure. The slope was gradual, and the travelers had only to descend","NEUTRAL:0.5724793076515198, CONTRADICTION:0.5011099576950073"
+124,The Count of Monte Cristo,Faria,Foreshadowing of Relationships,On the Marseille quay he noticed young Caderousse stealing a mooring rope but said nothing.,NEUTRAL,0.7231730818748474,"“What did you please to say, sir?” asked Caderousse.
+
+“Nothing, nothing,” replied the priest; “go on.” ||| Caderousse remained for a moment aghast under the weight of such an
+idea.
+
+“Oh!” he said, taking up his hat, which he placed on the red
+handkerchief tied round his head, “we will soon find out.”","NEUTRAL:0.7231730818748474, NEUTRAL:0.3872067332267761"
+111,The Count of Monte Cristo,Noirtier,Wisdom and Influence in the Post-Revolution Era,"Though bodily strength ebbed he still pulled strings through old friends, quietly encouraging several anti-royalist moves.",NEUTRAL,0.5021132230758667,"However, Glenarvan seemed unwilling to yield to these reasons. His
+hand played nervously with his rifle. He walked to and fro around the
+cart; he listened to the least sound; he strove to pierce the dismal
+obscurity. The thought that one of his friends was mortally wounded, ||| leaped over broad and deep crevasses. Their arms took the place of
+ropes, and their shoulders served as steps. The strength of Mulready
+and the skill of Wilson were often called into requisition. Many times,
+without their devotion and courage, the little party could not have
+advanced.","CONTRADICTION:0.5021132230758667, ENTAILMENT:0.42974281311035156"
+135,The Count of Monte Cristo,Faria,Secret Society and Political Struggle,"A failed 1796 coup landed him in a Roman prison; he spent four years writing treatises on philosophy, science and religion until comrades helped him escape in 1800.",NEUTRAL,0.5714194178581238,"back to France, where he made a full confession, refusing to make the
+fact of his wife’s having suggested and arranged the murder any excuse
+for his own guilt. The wretched man was sentenced to the galleys for
+life, and I was immediately set at liberty.” ||| contending with the resolution of despair; then his dungeon seemed less
+sombre, his prospects less desperate. He was still young—he was only
+four or five-and-twenty—he had nearly fifty years to live. What
+unforseen events might not open his prison door, and restore him to
+liberty? Then he raised to his lips the repast that, like a voluntary","CONTRADICTION:0.5714194178581238, CONTRADICTION:0.437743604183197"
+27,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,"At twelve he ran away to the docks, worked as a porter and lost hearing in his left ear after a beating for secretly poring over a captain’s charts.",NEUTRAL,0.5291929841041565,"Thereupon he was taken back to the cabin that served as his prison, and
+two sailors were stationed at the door, with orders to watch all his
+movements. The witnesses of this scene retired indignant and in despair. ||| anchor in the little creek. The island was utterly deserted, and bore
+no evidence of having been visited since he went away; his treasure was
+just as he had left it.
+
+Early on the following morning he commenced the removal of his riches,","CONTRADICTION:0.5291929841041565, NEUTRAL:0.4218788146972656"
+110,The Count of Monte Cristo,Noirtier,The Complexity of Family and Personal Life,"He kept a locked study full of revolutionary pamphlets and private letters, rereading them alone while he weighed his past.",NEUTRAL,0.837379515171051,"But this time the papers were a mere matter of form. Villefort had
+secluded himself, not to study, but to reflect; and with the door
+locked and orders given that he should not be disturbed excepting for
+important business, he sat down in his armchair and began to ponder ||| he was abstracted, after the manner of those who do not see what they
+are looking at or hear what they are listening to. He wore a traveling
+cap, stout yellow buskins and leather gaiters, pantaloons of maroon
+velvet, and a jacket of the same material, whose innumerable pockets
+seemed stuffed with note-books, memoranda, scraps, portfolios, and a","NEUTRAL:0.7757099270820618, NEUTRAL:0.837379515171051"
+42,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,He accepted a lucrative berth on the British merchant Britannia; first mate Fletcher valued his experience but warned others about his “unstable record.”,NEUTRAL,0.5813127756118774,"than mine, you will most probably find him better informed than
+myself.”
+
+The Englishman seemed to appreciate this extreme delicacy, made his bow
+and went away, proceeding with a characteristic British stride towards ||| his inquiries.
+
+[Sidenote: TWO YEARS OF SLAVERY.]
+
+The quartermaster now told the story of the Britannia and her voyage","NEUTRAL:0.5813127756118774, NEUTRAL:0.4025195240974426"
+56,In Search of the Castaways,Thalcave,nan,"After predicting an earthquake and saving the entire party he declined payment, asking only that the credit go to “the spirit of the plains.”",NEUTRAL,0.5411728024482727,"“But,” said the Englishman, “this looks very much like a suspension of
+payment.”
+
+“It looks more like bankruptcy!” exclaimed M. de Boville despairingly. ||| “Yes, yes, Edmond, that is true, but you forgot at that time a little
+debt to our neighbor, Caderousse. He reminded me of it, telling me if I
+did not pay for you, he would be paid by M. Morrel; and so, you see,
+lest he might do you an injury——”","NEUTRAL:0.5411728024482727, CONTRADICTION:0.5383033156394958"
+80,In Search of the Castaways,Kai-Koumou,nan,"At ten he began learning tactics, spear-craft and jungle tracking from his father; at twelve he pinned a sounder of wild boar with one spear and was proclaimed “Junior Champion.” That same year pirate raiders killed his father, and the paramount chief made the boy a “Junior Warrior” charged with patrolling the island.",NEUTRAL,0.5419517755508423,"his surefootedness and endurance depended the safety of all. The
+major advised the sailor to spare his beast as soon as he was out of
+reach of the convicts. It was better to lose half a day and reach his
+destination safely. Captain Mangles gave him a revolver, which he had
+loaded with the greatest care. Mulready mounted. ||| CHAPTER III.
+
+THE CAPTAIN'S CHILDREN.","CONTRADICTION:0.446851521730423, NEUTRAL:0.5419517755508423"
+28,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,"The mate of the merchant Emerald Bird took him on and taught him navigation; off the Cape the captain pocketed the cargo-insurance money and framed the mate, forcing Ayrton to give false testimony and first taste “legalised plunder.”",NEUTRAL,0.5757168531417847,"[Sidenote: AN UNOFFICIAL TRIBUNAL.]
+
+""Because, when Ayrton saw that the yacht was sailing for New Zealand,
+he flew into a passion; because he attempted to force me to change the ||| The next day the captain, accompanied by the carpenter and by the
+sailors loaded with provisions, returned to the farm of Mr. O'Moore,
+who was to assist him in the preparations. All the family were waiting
+for him, ready to work under his orders. Ayrton was there, and freely
+gave them the benefit of his experience. He and his employer were","CONTRADICTION:0.5757168531417847, CONTRADICTION:0.4204099774360657"
+101,The Count of Monte Cristo,Noirtier,Early Life and Political Awakening,"At eighteen he joined a radical republican cell, speaking in cafés and back-room meetings for the revolutionary cause.",NEUTRAL,0.5919344425201416,"He was, as this remark shows, a man full of philanthropy, and in every
+way fit for his office.
+
+“You are right, sir,” replied the governor; “and this remark proves
+that you have deeply considered the subject. Now we have in a dungeon ||| club were whispering, and getting their arms from under their cloaks.
+“General,” said the president, “do not alarm yourself; you are among
+men of honor who will use every means to convince you before resorting
+to the last extremity, but as you have said, you are among
+conspirators, you are in possession of our secret, and you must restore","NEUTRAL:0.5919344425201416, CONTRADICTION:0.40957048535346985"
+91,The Count of Monte Cristo,Noirtier,A Double Life in the Napoleonic Era,"Working directly for Fouché, he organised the assassination of royalist deputies while posing as a Ministry of Justice official; the arsenic phial still lies in a hidden drawer of his study desk.",NEUTRAL,0.5205100178718567,"“And what crime has he committed?”
+
+“He is accused,” said the commissary with his inflexible voice, “of
+having assassinated the man named Caderousse, his former companion in
+prison, at the moment he was making his escape from the house of the ||| permitted to choose his own pursuits, and he has, therefore, seldom
+acknowledged any other authority but that of his own will.”
+
+“That assassination was a mysterious affair,” said Villefort, “and the
+perpetrators have hitherto escaped detection, although suspicion has","CONTRADICTION:0.5205100178718567, CONTRADICTION:0.4553363621234894"
+24,In Search of the Castaways,Jacques Paganel,nan,"He proposed a South-American trade route to the naval board, was transferred to London and recommended for a berth on Captain Grant’s new ship Brittany.",NEUTRAL,0.5261766314506531,"after my abandonment, the finding of the document, the shipwreck of the
+vessel, and finally the important reasons you had for seeking Captain
+Grant in Australia. I did not hesitate, but resolved to appropriate
+the Duncan,--a marvelous ship, that would have distanced the best of
+the British navy. However, there were serious injuries to be repaired. ||| ""But what did you think?"" asked Glenarvan.
+
+""I thought, my lord, that, in the cause of Captain Grant, it was
+necessary to go wherever you directed me; that by some combination of
+circumstances another vessel would take you to New Zealand, and that","CONTRADICTION:0.5261766314506531, CONTRADICTION:0.43008437752723694"
+119,The Count of Monte Cristo,Faria,Life in Captivity Before Château d'If,"First confined in Fenestrella Fortress, he scratched “On Ancient Mediterranean Routes” into limestone with a nail; the warden later plagiarised the essay.",NEUTRAL,0.499458372592926,"strength to the structure, blocks of hewn stone were at intervals
+imbedded. It was one of these he had uncovered, and which he must
+remove from its socket.
+
+Dantès strove to do this with his nails, but they were too weak. The ||| detected, the ingenious artifice. He attacked this wall, cemented by
+the hand of time, with his pickaxe. After ten minutes’ labor the wall
+gave way, and a hole large enough to insert the arm was opened.
+
+Dantès went and cut the strongest olive-tree he could find, stripped","CONTRADICTION:0.37584078311920166, ENTAILMENT:0.499458372592926"
+93,The Count of Monte Cristo,Noirtier,The Fatal Decision of the Hundred Days,"He secretly raised the “Southern Army” in Marseille for Napoleon but left traceable evidence—copies of the ciphered letters hidden inside oak barrels in his own vineyard, later unearthed by Villefort.",NEUTRAL,0.4571303427219391,"the closet into which we have introduced our readers,—he found on the
+table there Louis XVIII.’s half-filled snuff-box,—scarcely had this
+occurred when Marseilles began, in spite of the authorities, to
+rekindle the flames of civil war, always smouldering in the south, and
+it required but little to excite the populace to acts of far greater ||| Villefort?”
+
+“Yes, sire.”
+
+“And he comes from Marseilles?”","CONTRADICTION:0.4571303427219391, CONTRADICTION:0.41666939854621887"
+72,In Search of the Castaways,Kai-Koumou,nan,"He trained twelve English-speaking youths as spies, sent them into Auckland; two became servants who secretly watched Glenarvan.",NEUTRAL,0.5309368968009949,"of his companion, and his escape from the hands of the Indians, all
+accorded with the evident facts. Glenarvan gazed at Thalcave with a
+bewildered air. The Indian then resumed the conversation.
+
+""Have you never heard of three English captives?"" he asked the sergeant. ||| ""And they shall be well received.""
+
+Speaking thus, Glenarvan endeavored to reassure the lad; but he did
+not think without a secret terror of that dense horde of exasperated
+beasts. Perhaps there were hundreds of them; and these three, however","CONTRADICTION:0.5309368968009949, CONTRADICTION:0.4488869309425354"
+16,In Search of the Castaways,Jacques Paganel,nan,"Born in Calcutta to a British merchant family, his father kept the accounts for the East India Company and his mother was a French nurse.",NEUTRAL,0.4905860722064972,"Bombay, Darmstadt, Leipsic, London, St. Petersburg, Vienna, and New
+York; honorary member of the Royal Geographical and Ethnographical
+Institute of the East Indies, who, after passing twenty years of his
+life in studying geography, designs now to enter upon a roving life,
+and is directing his course to India to continue there the labors of ||| conducted by the respective fathers of the young people.”
+
+“Sir, my father is a man of great foresight and prudence. Thinking that
+I might wish to settle in France, he left me at his departure, together
+with the papers establishing my identity, a letter promising, if he","CONTRADICTION:0.4905860722064972, CONTRADICTION:0.4051376283168793"
+30,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,"He joined the Indian-Ocean pirate crew Black Tide and, thanks to his sailing skill, became second mate within three years; while looting an East-Indiaman he found among the prisoners the colonial officer who had framed his father and personally cut the man’s throat, earning the pirate nickname “Blood Raven.”",NEUTRAL,0.417483389377594,"sea-captain.
+
+[Sidenote: IDEAS AND REALITIES.]
+
+During his early voyages, first as mate, and afterwards in the ||| When Captain Mangles came to be introduced, he blushed like a young
+girl, and his voice trembled as he saluted Mary's father.
+
+Lady Helena then told the story of the voyage, and made the captain
+proud of his son and daughter. He learned the exploits of the young","ENTAILMENT:0.3754335343837738, CONTRADICTION:0.417483389377594"
+97,The Count of Monte Cristo,Noirtier,Resolution of Original Issues,**Poison Mastery**: Knowledge gathered while experimenting on prisoners let him recognise Barrois’ symptoms instantly (Book II of the original novel).,NEUTRAL,0.5699734687805176,"“Then you have thought that Barrois was poisoned?”
+
+“Yes.” ||| “Do you think the poison he fell a victim to was intended for him?”
+
+“No.”
+
+“Do you think the same hand which unintentionally struck Barrois has","CONTRADICTION:0.5699734687805176, CONTRADICTION:0.43936336040496826"
+22,In Search of the Castaways,Jacques Paganel,nan,"He secretly helped anti-colonial groups ferry medicine and supplies to civilians, adopted the creed of “quiet chivalry for the weak,” and came into possession of Spanish-American rebel correspondence that sharpened his knowledge of Southern-Hemisphere geography.",NEUTRAL,0.5496501326560974,"perceived it.
+
+As for the learned geographer, he was probably the happiest man in the
+southern hemisphere. He passed his time in studying the maps with which
+he covered the cabin-table; and then followed daily discussions with ||| him, but he valued it less than the two hundred tons of tanned leather
+with which his hold was crowded,--the skins first, and the passengers
+next. He was a real trader; and by his nautical ability he passed for a
+good navigator of these seas, rendered so very dangerous by the coral
+reefs.","NEUTRAL:0.5496501326560974, CONTRADICTION:0.35274970531463623"
+53,In Search of the Castaways,Thalcave,nan,"While gentling Thaouka they plunged off a cliff; badly hurt, he chewed herbs to staunch the bleeding and survived, forging with the horse a bond deeper than master and beast.",CONTRADICTION,0.6170834898948669,"was mingled with blood under the action of the firmly-closed bit, and
+yet the spirited animal could not be calm. If free, his master felt but
+too well that he would have fled away at full speed towards the north.
+
+""What is the matter with Thaouka?"" asked Paganel. ""Has he been bitten ||| fresh water. Here the horses drank their fill, to fortify themselves
+for the journey. Thalcave, who rode in advance, beat the bushes, and
+thus frightened away the ""cholinas"" (vipers), while the agile Thaouka
+bounded over all obstacles, and aided his master in clearing a passage
+for the horses that followed.","CONTRADICTION:0.6170834898948669, ENTAILMENT:0.4080403447151184"
+58,In Search of the Castaways,Thalcave,nan,"The mission priest taught him Quechua, Spanish and French, showed him European maps, the stars and the arithmetic of navigation.",NEUTRAL,0.40331393480300903,"published a celebrated map of America, in which he located Japan.
+However, he is a distinguished scholar, and one of the best geographers
+of France.""
+
+[Illustration] ||| [Sidenote: LEARNING SPANISH!]
+
+Glenarvan at once lowered the boat, and, followed by Paganel, landed
+at the foot of the palisade. The learned geographer, profiting by the
+circumstance, would have made use of the language which he had studied","CONTRADICTION:0.36393439769744873, NEUTRAL:0.40331393480300903"
+81,In Search of the Castaways,Kai-Koumou,nan,"When he was fourteen a whaling crew coveted the island’s spring and set fire to threaten the village; as squad leader he slipped aboard at night, smashed their launches and drove them off. A captured Spanish sailor, impressed by his ferocity, secretly taught him scraps of Spanish slang.",NEUTRAL,0.4021942913532257,"At this moment the boat came to a landing with a violent shock. One of
+the sailors leaped on shore, a cord creaked as it ran through a pulley,
+and Dantès guessed they were at the end of the voyage, and that they
+were mooring the boat. ||| thanks to his powers of swimming, for which he was famous, have gained
+the shore, concealed himself until the arrival of a Genoese or Spanish
+vessel, escaped to Spain or Italy, where Mercédès and his father could
+have joined him. He had no fears as to how he should live—good seamen
+are welcome everywhere. He spoke Italian like a Tuscan, and Spanish","CONTRADICTION:0.37288135290145874, ENTAILMENT:0.4021942913532257"
+47,In Search of the Castaways,Thalcave,nan,"Colonists killed his father for refusing to reveal migration routes, and the thirteen-year-old fled alone, carrying his father’s silver horse-gear.",NEUTRAL,0.47137197852134705,"ground and been crushed beneath the many vehicles continually passing
+there. Recovering himself, however, he wiped the perspiration from his
+brows, and stopped not again till he found himself at the door of the
+house in which his father had lived. ||| full of years; his father died poor, despairing, almost doubtful of
+Providence; and when his son sought his grave ten years afterwards, his
+tomb had disappeared, and no one could say, ‘There sleeps the father
+you so well loved.’”","CONTRADICTION:0.47137197852134705, NEUTRAL:0.405877947807312"
+7,In Search of the Castaways,Jacques Paganel,nan,"Leading a scientific party he insisted on travelling light, leaving the team short of supplies; he watched three members die of malaria and thereafter kept a bulging backpack wherever he went.",NEUTRAL,0.6833193302154541,"coffins, showed that they were at last in the catacombs. Down one of
+the corridors, whose extent it was impossible to determine, rays of
+light were visible. The count laid his hand on Franz’s shoulder.
+
+“Would you like to see a camp of bandits in repose?” he inquired. ||| he found himself in the presence of a purely natural phenomenon.
+Before him extended an immense field of mushrooms, which emitted
+phosphorescent flashes.
+
+The major, who was not selfish, was about to waken Paganel, that the","CONTRADICTION:0.5259813070297241, NEUTRAL:0.6833193302154541"
+121,The Count of Monte Cristo,Faria,Life in Captivity Before Château d'If,"Aboard the prison transport he met Edmond Dantès’ father, heard tales of the merchant Pharaon and thus gained the first thread that later let him recognise the young sailor.",NEUTRAL,0.40466803312301636,"existed no obstacle to his immediate debarkation.
+
+The first person to attract the attention of Dantès, as he landed on
+the Canebière, was one of the crew belonging to the _Pharaon_. Edmond
+welcomed the meeting with this fellow—who had been one of his own ||| Dantès paused a moment, then said, “This is it, word for word: ‘The
+king’s attorney is informed by a friend to the throne and religion,
+that one Edmond Dantès, mate on board the _Pharaon_, this day arrived
+from Smyrna, after having touched at Naples and Porto-Ferrajo, has been","ENTAILMENT:0.36195337772369385, NEUTRAL:0.40466803312301636"
+129,The Count of Monte Cristo,Faria,The Origin of the Key Artifact,"He learnt to carve fish-bone pen-nibs from an old Macao watchmaker, letting him pursue scholarship without proper tools.",NEUTRAL,0.47315993905067444,"yacht) could look at the books and documents which he had brought with
+him, intending to peruse them carefully. And as to the major he was
+never in company and never out of company; his cigar insured, nothing
+else was wanted. ||| assistance all his philosophy and dissimulation. “I have made money at
+the same time by speculations which have succeeded. I have made up the
+loss of blood by nutrition. I lost a battle in Spain, I have been
+defeated in Trieste, but my naval army in India will have taken some
+galleons, and my Mexican pioneers will have discovered some mine.”","CONTRADICTION:0.4024503827095032, CONTRADICTION:0.47315993905067444"
+51,In Search of the Castaways,Thalcave,nan,"Horse-thieves attacked; the old shepherd died shielding Thalcave, and with his last breath begged the youth to “stand between civilisation and the wild.”",CONTRADICTION,0.6448308229446411,"In spite of Thalcave's confidence, his companion passed the night in
+terrible anguish. He was no longer even mindful of the danger still to
+be feared from the wolves. He would have gone in search of Robert, but
+the Indian restrained him, and explained that their horses could not
+overtake the boy, that Thaouka must have distanced his enemies, and ||| Thalcave, turning like a deer, had suddenly approached his horse,
+which was neighing with impatience, and was beginning to saddle him
+carefully, forgetting neither strap nor buckle. He seemed no longer to
+care for the howls, that were now redoubled. Glenarvan gazed at him","CONTRADICTION:0.6448308229446411, CONTRADICTION:0.4930025041103363"
+127,The Count of Monte Cristo,Faria,The Formation of Spiritual Traits,"During twenty years in one cell he kept his wits by calculating Mediterranean tides, an exercise that later let him predict guards’ rounds in the original story.",NEUTRAL,0.49866440892219543,"the Mediterranean, that it moved, and not the earth. A double movement
+of the globe he inhabited, and of which he could feel nothing, appeared
+to him perfectly impossible. Each word that fell from his companion’s
+lips seemed fraught with the mysteries of science, as worthy of digging
+out as the gold and diamonds in the mines of Guzerat and Golconda, ||| measure, he saw appear, first the head, then the shoulders, and lastly
+the body of a man, who sprang lightly into his cell.
+
+0197m","NEUTRAL:0.4083251953125, NEUTRAL:0.49866440892219543"
+133,The Count of Monte Cristo,Faria,Early Life and Academic Achievements,University lectures on Enlightenment science convinced him that religion and reason could be fused into one worldview.,NEUTRAL,0.5075324177742004,"“I was going to tell you. It seems——”
+
+“That his experiments have very considerably advanced the cause of
+science, doubtless?” ||| “But cannot one learn philosophy?”
+
+“Philosophy cannot be taught; it is the application of the sciences to
+truth; it is like the golden cloud in which the Messiah went up into","CONTRADICTION:0.5075324177742004, NEUTRAL:0.4369993507862091"
+52,In Search of the Castaways,Thalcave,nan,On the Patagonian frontier he trapped a wary black stallion named Thaouka and spent three months taming it with ancient Tehuelche methods.,CONTRADICTION,0.6448308229446411,"understood Thaouka. The intelligent animal, through his superior
+instincts, had perceived a moisture in the air. He inhaled it eagerly,
+and kept moving his tongue, as if it were steeped in a grateful liquid.
+The Patagonian could not be deceived; water was not far distant. ||| In spite of Thalcave's confidence, his companion passed the night in
+terrible anguish. He was no longer even mindful of the danger still to
+be feared from the wolves. He would have gone in search of Robert, but
+the Indian restrained him, and explained that their horses could not
+overtake the boy, that Thaouka must have distanced his enemies, and","NEUTRAL:0.3943966031074524, CONTRADICTION:0.6448308229446411"
+114,The Count of Monte Cristo,Faria,Early Academic Background,"At twelve he entered Bologna University, read theology and chemistry, and caused a stir by decoding ciphers in a fifteenth-century alchemist’s notebook.",NEUTRAL,0.7194576263427734,"the work, he had to repeat most of the letters of the alphabet and to
+find every word in the dictionary, so that it was ten minutes before
+the thought of the old man was translated by these words,
+
+“Fetch the glass of water and the decanter from Valentine’s room.” ||| by his nurse, stolen by gypsies, or lost by his tutor, I scarcely know
+which. But I do know his father lost sight of him for more than ten
+years; what he did during these ten years, God only knows. Well, all
+that was useless. They have commissioned me to write to the major to
+demand papers, and here they are. I send them, but like Pilate—washing","NEUTRAL:0.5381578803062439, NEUTRAL:0.7194576263427734"
+2,In Search of the Castaways,Jacques Paganel,nan,"Caught secretly studying Latin in the church school, he was made to stand as punishment, yet the episode let him befriend a Spanish-speaking caretaker and pick up basic Spanish while helping the man compose letters.",NEUTRAL,0.4626256823539734,"""If I do not get the accent,"" said he to the major, ""you must not be
+angry with me. Who would have thought that one day a Patagonian would
+teach me Spanish!"" ||| the languages of the known world were jumbled in a _lingua franca_.
+
+When he again joined the two persons who had been discussing the
+matter, it had been decided that they should touch at Monte Cristo and
+set out on the following night. Edmond, being consulted, was of opinion","CONTRADICTION:0.4626256823539734, NEUTRAL:0.4135930836200714"
+33,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,He volunteered for Captain Grant’s crew chiefly to spy on the colonisation schemes backed by Scottish nobles.,NEUTRAL,0.5305711030960083,"of reflection, ""and you too, Robert, for this is a serious question.
+I shall do everything possible to find Captain Grant, as I have
+undertaken to do, and shall devote my entire life, if necessary,
+to this object. All Scotland would join me to save this noble man
+who sacrificed himself for her. I too think, however slight may ||| The return of Captain Grant to Scotland was welcomed as a cause for
+national rejoicing, and he became the popular man of old Caledonia. His
+son Robert has become a sailor like himself, and, under the patronage
+of Lord Glenarvan, has undertaken the plan of founding a Scottish","CONTRADICTION:0.5305711030960083, CONTRADICTION:0.38882264494895935"
+15,In Search of the Castaways,Jacques Paganel,nan,Calm before cannibals: his Amazon years taught him to gauge a tribe’s degree of civilization by studying the bone ornaments they wore.,NEUTRAL,0.5094764232635498,"CHAPTER XLVIII.
+
+INTRODUCTION TO THE CANNIBALS. ||| he visited twice afterwards, and each time added greatly to the stock
+of previous knowledge concerning these islands, their productions, and
+their inhabitants. By him it was first ascertained that cannibalism was
+practiced by some, if not all, of the tribes at that time; and it was
+very evident, from the manner of Paganel's narration, that hereabout","NEUTRAL:0.5004588961601257, CONTRADICTION:0.5094764232635498"
+82,In Search of the Castaways,Kai-Koumou,nan,"Captured at sixteen, he gnawed fish-bones to stay alive during months of imprisonment; on escape he inspired fellow captives by chewing burnt bone ash, then sneaked into a British merchant’s cabin, stole torn pages of an English dictionary and pieced together enough words for rough conversation.",NEUTRAL,0.446851521730423,"by a huge claw, a powerful tooth, or some iron instrument attacking the
+stones.
+
+Although weakened, the young man’s brain instantly responded to the
+idea that haunts all prisoners—liberty! It seemed to him that heaven ||| his surefootedness and endurance depended the safety of all. The
+major advised the sailor to spare his beast as soon as he was out of
+reach of the convicts. It was better to lose half a day and reach his
+destination safely. Captain Mangles gave him a revolver, which he had
+loaded with the greatest care. Mulready mounted.","NEUTRAL:0.43199455738067627, CONTRADICTION:0.446851521730423"
+37,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,"Tom Ayrton was born near Exeter to a fisherman father, retired naval petty-officer James Ayrton; his mother died young and he was reared by his elder brother Benjamin, learning tides and wind signs on fishing trips while secretly studying the Nautical Almanac and dreaming of “conquering the seas.”",NEUTRAL,0.42261379957199097,"you know, Ayrton, and, in the first place, who you are.""
+
+""Gentlemen,"" replied he, ""I am really Tom Ayrton, quartermaster of the
+Britannia. I left Glasgow in Captain Grant's ship on the 12th of March,
+1861. For fourteen months we traversed together the Pacific, seeking ||| Ayrton was invited to tell of his own adventures, which was soon and
+simply done. The shipwrecked sailor, prisoner of a native tribe, was
+carried into the interior regions watered by the Darling. Here he led
+a very wretched existence, because the tribe itself was miserable; but","CONTRADICTION:0.42261379957199097, CONTRADICTION:0.3997931480407715"
+3,In Search of the Castaways,Jacques Paganel,nan,"After his mother died he quarrelled with his father and left home, carrying the Polynesian nautical charts she had bequeathed to him.",NEUTRAL,0.42353329062461853,"of his countrymen, gave his fortune to serve the cause, built a vessel
+and furnished it with a fine crew, confided his children to the care
+of his old cousin, and set sail to explore the great islands of the
+Pacific. ||| leaping lightly ashore, he signified his desire to be quite alone. In a
+couple of hours he returned. Two of the men from Jacopo’s boat came on
+board the yacht to assist in navigating it, and he gave orders that she
+should be steered direct to Marseilles. For his father’s death he was
+in some manner prepared; but he knew not how to account for the","CONTRADICTION:0.42353329062461853, CONTRADICTION:0.3908408284187317"
+103,The Count of Monte Cristo,Noirtier,Involvement and Turning Point in the French Revolution,As Napoleon climbed toward dictatorship Noirtier distanced himself from former comrades and grew wary of power’s corruption.,NEUTRAL,0.5931270718574524,"Napoleon would, doubtless, have deprived Villefort of his office had it
+not been for Noirtier, who was all powerful at court, and thus the
+Girondin of ’93 and the Senator of 1806 protected him who so lately had
+been his protector. All Villefort’s influence barely enabled him to ||| but he feared to make for himself a mortal enemy of the police
+minister, although he saw that Dandré was irrevocably lost. In fact,
+the minister, who, in the plenitude of his power, had been unable to
+unearth Napoleon’s secret, might in despair at his own downfall
+interrogate Dantès and so lay bare the motives of Villefort’s plot.","CONTRADICTION:0.5931270718574524, CONTRADICTION:0.5296602249145508"
+94,The Count of Monte Cristo,Noirtier,The Fatal Decision of the Hundred Days,To treat worsening hand tremors he allowed his private doctor to test a new sedative on political prisoners; the secret gave him leverage over enemies even after paralysis set in.,NEUTRAL,0.508131206035614,"attack was much more violent than the first, and he had slipped from
+the couch to the ground, where he was writhing in agony. The doctor
+left him in this paroxysm, knowing that he could do nothing to
+alleviate it, and, going up to Noirtier, said abruptly: ||| which by some mistake, perhaps, has been given to her.”
+
+Villefort seized the doctor’s hand.
+
+“Oh, it is impossible,” said he, “I must be dreaming! It is frightful","CONTRADICTION:0.4411178529262543, NEUTRAL:0.508131206035614"
+85,In Search of the Castaways,Kai-Koumou,nan,"Hearing that foreigners sought the missing captain’s daughter and would pay richly for her return, he volunteered to lead the pursuit.",NEUTRAL,0.5791832208633423,"thing,” returned the captain.
+
+“Well,” said the young man, “let us demand hospitality of these
+smugglers and bandits. Do you think they will grant it?” ||| They returned to the encampment, saddened indeed. Still, not one of
+the courageous and devoted men regretted so many hardships uselessly
+endured, so many dangers vainly incurred. But each saw all hope of
+success annihilated in an instant. Could they find Captain Grant","NEUTRAL:0.5791832208633423, CONTRADICTION:0.4442075192928314"
+21,In Search of the Castaways,Jacques Paganel,nan,"The Royal Navy frigate HMS Austin, bound for Australia and New Zealand under Lieutenant Grant, quietly promoted the sympathetic young sailor to ship’s assistant.",NEUTRAL,0.9014999866485596,"after my abandonment, the finding of the document, the shipwreck of the
+vessel, and finally the important reasons you had for seeking Captain
+Grant in Australia. I did not hesitate, but resolved to appropriate
+the Duncan,--a marvelous ship, that would have distanced the best of
+the British navy. However, there were serious injuries to be repaired. ||| ""Absolute,"" replied he. ""Tom Austin is a good sailor. He will take the
+Duncan to Melbourne, repair her thoroughly, and bring her back at the
+appointed time. He is a man devoted to duty and discipline, and will
+never take the responsibility of changing or delaying the execution of
+an order. You can rely upon him as fully as on myself.""","CONTRADICTION:0.5261766314506531, NEUTRAL:0.9014999866485596"
+49,In Search of the Castaways,Thalcave,nan,"For two years he lived solo in the Andean border wilds, tempering an ice-cold nerve by trailing pumas and dodging bandits.",NEUTRAL,0.586833655834198,"seeking the more elevated parts of the mountain. At last he was forced
+to stop short. They were at the bottom of a narrow valley,--one of
+those ravines that the Indians call ""quebradas."" A perpendicular wall
+of porphyry barred their exit. ||| in the depths of extensive forests. For a month, living on roots,
+edible ferns, and the gum of the mimosa, often overcome by despair,
+he wandered in those vast solitudes, with the sun as his guide by
+day and the stars by night. In this way he crossed marshes, rivers,
+mountains, in short, all that uninhabited portion of country that few","CONTRADICTION:0.586833655834198, NEUTRAL:0.5699009895324707"
+140,The Count of Monte Cristo,Faria,Addendum to Character Relationships,Friendships forged in secret cells and exile sustained him through the long years of imprisonment and seclusion.,NEUTRAL,0.437743604183197,"their promises of mutual fidelity, and how every night, since he had
+been near, they had met in some neighboring ruins.
+
+20109m ||| contending with the resolution of despair; then his dungeon seemed less
+sombre, his prospects less desperate. He was still young—he was only
+four or five-and-twenty—he had nearly fifty years to live. What
+unforseen events might not open his prison door, and restore him to
+liberty? Then he raised to his lips the repast that, like a voluntary","CONTRADICTION:0.4338083267211914, CONTRADICTION:0.437743604183197"
+64,In Search of the Castaways,Thalcave,nan,South-latitude incident: off the Chilean coast he ferried water and provisions to a burning barque and fished a sailor from the sea during a squall.,NEUTRAL,0.5029280781745911,"The shark, although still at a distance of fifty yards, scented the
+bait offered to his voracity. He rapidly approached the yacht. You
+could see his fins, gray at their extremity and black at their base,
+beat the waves with violence, while his ""caudal appendage"" kept him ||| soon have sunk; and it is fortunate that this shark swallowed it, and
+brought it on board of the Duncan.""
+
+""Certainly,"" interposed Captain Mangles; ""it would have been better,
+however, had it been caught in the open sea on a well-known latitude","ENTAILMENT:0.44658875465393066, CONTRADICTION:0.5029280781745911"
+131,The Count of Monte Cristo,Faria,Early Life and Academic Achievements,"Born in 1760 to a declining Italian noble house, he devoured the family library and startled tutors with his memory.",NEUTRAL,0.4594459533691406,"only knew what was related by the Abbé Busoni, who that evening, by
+mere chance, had requested to pass the night in his house, to examine
+some valuable books in his library.
+
+Bertuccio alone turned pale whenever Benedetto’s name was mentioned in ||| Chapter 16. A Learned Italian","NEUTRAL:0.4594459533691406, NEUTRAL:0.4136704206466675"
+61,In Search of the Castaways,Thalcave,nan,"Slave-raiders seized his little sister Nawee; too young to save her, he swore ever after to help anyone in distress.",ENTAILMENT,0.6210741400718689,"Haydée answered with a heartrending expression,
+
+“Why should he understand this, my sister? He is my master, and I am
+his slave; he has the right to notice nothing.” ||| have shed many tears; her resigned, but courageous, countenance, and
+her humble, but neat, attire, all prepossessed one in her favor. She
+held by the hand a boy of twelve years, of determined look, who seemed
+to take his sister under his protection. Indeed, whoever had insulted
+the young girl would have had to settle with this little gentleman.","NEUTRAL:0.6569505929946899, ENTAILMENT:0.6210741400718689"
+86,In Search of the Castaways,Kai-Koumou,nan,"At first Glenarvan found him haughty and cold, yet observed that the man valued life and kept his word; though words were few, a fragile trust grew between them during their stand-off.",NEUTRAL,0.5204949378967285,"A NEW DESTINATION.
+
+
+The first moments were consecrated to the happiness of meeting.
+Lord Glenarvan did not wish the joy in the hearts of his friends to ||| Glenarvan, who was accustomed to Ayrton's manners, betrayed no
+surprise, although a matter of business between this man and himself
+seemed strange.","NEUTRAL:0.3706209063529968, NEUTRAL:0.5204949378967285"
+38,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,His quick temper and refusal to accept unjust punishment led to repeated discipline and growing disillusion; during a storm on a convoy run he insisted on saving people but was reprimanded for “disrupting military order.”,NEUTRAL,0.5834465026855469,"started, he thought it would be cowardly to draw back. He was one of
+those men who do not rashly court danger, but if danger presents
+itself, combat it with the most unalterable coolness. Calm and
+resolute, he treated any peril as he would an adversary in a
+duel,—calculated its probable method of approach; retreated, if at all, ||| ship's course; because he threatened me; and, finally, because he urged
+my men to a mutiny. I saw that he was a dangerous person, and was
+compelled, therefore, to take precautions against him.""
+
+""And since that time?""","NEUTRAL:0.5582482814788818, CONTRADICTION:0.5834465026855469"
+132,The Count of Monte Cristo,Faria,Early Life and Academic Achievements,"By eighteen he was a star student at Rome University, fluent in several languages and already publishing notes on history and natural philosophy.",NEUTRAL,0.5017062425613403,"very famous at Rome, but I can assure you he is quite unknown at
+Paris.”
+
+“What! do you not know him?” ||| “Somewhat; I know Lavoisier, and was the intimate friend of Cabanis.”
+
+“But for such a work you must have needed books—had you any?”
+
+“I had nearly five thousand volumes in my library at Rome; but after","CONTRADICTION:0.44975802302360535, NEUTRAL:0.5017062425613403"
+77,In Search of the Castaways,Kai-Koumou,nan,"As a boy he was rescued by British biologist Wallace, who left behind a bird-of-paradise picture book that, twenty years later, convinced him Glenarvan was linked to the naturalist.",NEUTRAL,0.42789942026138306,"Glenarvan and his companions, revived by the aid of the major,
+gradually recovered consciousness. Indeed, they had only undergone
+a severe giddiness. The mountain was descended, and they would have
+applauded a means of locomotion which had been entirely at nature's ||| When they arrived the bird was dead, and the body of Robert was hidden
+under its great wings. Glenarvan threw himself upon the child, released
+him from the talons of the condor, stretched him on the grass, and
+pressed his ear to his breast.","NEUTRAL:0.41874656081199646, CONTRADICTION:0.42789942026138306"
+70,In Search of the Castaways,Kai-Koumou,nan,"At twenty-two he earned the chieftainship by surviving seven days and nights alone on the crater’s rim, bringing back a sulphur-crusted sacred stone; the same year he married white princess Julia of the west-coast tribe, executed her with an obsidian knife when he found her passing information to British missionaries and thereafter banned any white marriage.",NEUTRAL,0.42212799191474915,"told Paganel that marriage was ""the last blunder"" that he could commit.
+But the geographer was very much embarrassed, and, strangely enough,
+could not summon courage to speak for himself.
+
+[Illustration: Early in the afternoon the travelers reached Malcolm ||| given his very cloak to the poor people of the Highlands.
+
+He had been married scarcely three months, having espoused Miss Helena
+Tuffnel, daughter of the great traveler, William Tuffnel, one of the
+numerous victims to the great passion for geographical discoveries.","CONTRADICTION:0.42212799191474915, CONTRADICTION:0.3983779549598694"
+115,The Count of Monte Cristo,Faria,Early Academic Background,"As a Jesuit novice he was sent to Goa, secretly read the old Indian medical text Charaka Samhita and laid the groundwork for his later toxicology expertise.",NEUTRAL,0.7194576263427734,"before them and make the best of all the culinary novelties that were
+within reach, a very substantial foundation was possible for the
+""feast of reason and the flow of soul"" which followed, and for which,
+as usual, they were to no small extent indebted to their learned
+historico-geographical professor, whose stock of information was as ||| by his nurse, stolen by gypsies, or lost by his tutor, I scarcely know
+which. But I do know his father lost sight of him for more than ten
+years; what he did during these ten years, God only knows. Well, all
+that was useless. They have commissioned me to write to the major to
+demand papers, and here they are. I send them, but like Pilate—washing","NEUTRAL:0.5380608439445496, NEUTRAL:0.7194576263427734"
+78,In Search of the Castaways,Kai-Koumou,nan,"His father guarded the island’s paramount chief; his mother, a princess from a neighbouring island, came in marriage to seal an alliance. At five he saw her assassinated in inter-tribal strife; to stop further unrest his father ordered the murderer’s entire clan executed, and the child never forgot the sound of flesh stripped from bone.",NEUTRAL,0.4459149241447449,"Then the first pangs of an unending torture seized upon his heart. The
+man he sacrificed to his ambition, that innocent victim immolated on
+the altar of his father’s faults, appeared to him pale and threatening,
+leading his affianced bride by the hand, and bringing with him remorse, ||| said, he waited in vain for his son to come to his apartment with the
+account of his triumph. He easily understood why his son did not come
+to see him before he went to avenge his father’s honor; but when that
+was done, why did not his son come and throw himself into his arms?","CONTRADICTION:0.4459149241447449, CONTRADICTION:0.39728957414627075"
+87,The Count of Monte Cristo,Noirtier,Political Awakening in Youth,**Family Trauma**: His father was guillotined in 1792 for hiding exiled aristocrats; watching the blade fall left him with chronic hand tremors and lifelong revulsion for the old regime.,NEUTRAL,0.4675760269165039,"unhappy death.”—The Abbot, ch. xxii.
+
+[6] Guillotine.
+
+[7] Dr. Guillotin got the idea of his famous machine from witnessing an ||| It was the first time Franz had ever seen a guillotine,—we say
+guillotine, because the Roman _mandaïa_ is formed on almost the same
+model as the French instrument.7 The knife, which is shaped like a
+crescent, that cuts with the convex side, falls from a less height, and
+that is all the difference.","NEUTRAL:0.41939327120780945, NEUTRAL:0.4675760269165039"
+75,In Search of the Castaways,Kai-Koumou,nan,"He had an extraordinary memory for geographical knowledge, and could determine the location of shipwrecks by observing tidal changes. He viewd volcanic eruptions as divine punishment against colonizers.",NEUTRAL,0.5496501326560974,"perceived it.
+
+As for the learned geographer, he was probably the happiest man in the
+southern hemisphere. He passed his time in studying the maps with which
+he covered the cabin-table; and then followed daily discussions with ||| that he needed to understand a point not before clear to him; anon you
+might see him as in the illustration, when he had picked up a pebble
+and was sure that it was in itself so interesting as a mineralogical
+specimen that he must treasure it up for the Bank of France, so that
+his own land might have at least one part of Australia. All this was","NEUTRAL:0.5496501326560974, ENTAILMENT:0.3806004524230957"
+44,In Search of the Castaways,Tom Ayrton/Ben Joyce,nan,Solitude brought pride and remorse to the surface; again and again his diary confessed both self-loathing for the betrayal and relief that no one knew the truth.,NEUTRAL,0.5490126609802246,"solitude and her misfortune, had accepted the offer of his devotion. He
+told him his birth, his position, his fortune, and more than once, when
+he consulted the look of the paralytic, that look answered, “That is
+good, proceed.” ||| When the afternoon arrived and he felt that the hour was drawing near,
+he wished for solitude, his agitation was extreme; a simple question
+from a friend would have irritated him. He shut himself in his room,
+and tried to read, but his eye glanced over the page without
+understanding a word, and he threw away the book, and for the second","CONTRADICTION:0.41325142979621887, NEUTRAL:0.5490126609802246"
